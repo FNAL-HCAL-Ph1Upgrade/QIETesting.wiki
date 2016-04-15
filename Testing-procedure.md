@@ -24,7 +24,7 @@
 - ParserQIE11: Click “Start QIE11 Test” 
 	- Important to do this first, the parser will wait until robot starts
 - Double check that clam is open and all chips are laying flat in the trays
-- Main Robot window: Click “Run"
+- Main Robot window: Click "Auto Restart", this will effectively click “Run"
 - If you need to pause the robot: Press “Pause”, don’t use HALT. If part is being tested, it will finish that part, put It back and then it will park itself.
 - Output files will appear at:
 	- C:\ChipData\qie11
