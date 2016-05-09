@@ -16,9 +16,9 @@
 
 ### Loading the Sorting file
 
-- Copy your selected Sorting_<tray numbers>.txt file 
+- Copy your selected `Sorting_<tray numbers>.txt` file 
 - Remove existing Sorting.txt file in C:\Sorter
-- Paste Sorting_<tray numbers>.txt in C:\Sorter and rename it to Sorting.txt
+- Paste `Sorting_<tray numbers>.txt` in C:\Sorter and rename it to Sorting.txt
 - Format is ChipID - tray - row - column - status, where status = 0,1,2 for bad, good, marginal
 
 ### Moving the SortedChipLocationInfo file
@@ -47,8 +47,12 @@ and rename it to SortedChipLocationInfo_<list of tray numbers>.txt
      - Click "Trays Done"
 - When at this point the chips change color to green and red to indicate Good/Bad, you can move on to the next step. If not, follow these steps:
      - Check that the Sorting.txt file contains the tray numbers you just put in; if not, put correct Sorting.txt file in place
+     - do File->Save, put in a number and save it
      - Close Sorter.exe application
      - Open Sorter.exe application
+     - Do File->Restore and put in the number you used to save it
+     - If the green/red colors appear, you are good to go to the next step, if not continue here
+     - Close and open Sorter.exe
      - Press "Change trays" again
      - Press "New tray" for all instances again (after making sure the tray numbers and type are set correctly)
      - Probably the display will have black boxes. 
