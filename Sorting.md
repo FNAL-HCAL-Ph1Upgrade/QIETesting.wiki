@@ -40,10 +40,10 @@ and rename it to SortedChipLocationInfo_<list of tray numbers>.txt
 ### Sorting
 
 - Open Sorter.exe application if not open
-- Press "Change trays"
+- Press "Change trays", **NEW INSTRUCTIONS**
+     - Click "New Tray" on all instances (**NEW: do this first**)
      - Update the tray numbers
-     - Make sure the type of tray is set to "Untested/Good" for filled trays and "Bad" (or "Marginal") for empty trays"
-     - Click "New Tray" on all instances
+     - Make sure the type of tray is set to "Untested/Good" for filled trays and "Bad" (or "Marginal") for empty trays". If this is not the case, try using "File->Redefine trays" or exit the program, open it up and press change trays. 
      - Click "Trays Done"
 - When at this point the chips change color to green and red to indicate Good/Bad, you can move on to the next step. If not, follow these steps:
      - Check that the Sorting.txt file contains the tray numbers you just put in; if not, put correct Sorting.txt file in place
