@@ -12,7 +12,7 @@ Steps to set up the robot computer:
 	- Enter P (Start Parser)
 	- Says "PARSER ACTIVE” , then kill window with X
 - If fully new setup, Check C:\ParserQIE10\QIE10test.txt (ASIC tester control language) or equivalent for QIE11, to make sure that "test,65" is not commented out. This makes all chips good, so that we can run in test-only/no-sort mode
-- When switching between qie10 and qie11: My Computer -> Local Disk C:\ -> Edit parser.ini for qie10 or qie11
+- When switching between qie10 and qie11: My Computer -> Local Disk C:\Parser\ -> Edit parser.ini for qie10 or qie11 (at least I think it's the version in C:\Parser and not the version in C:\)
 - If you want to switch between running test via robot or manually:
 	- uncomment "waitrobot" in  C:\ParserQIE10\QIE10test.txt, save, Reload in "ASIC Test System / ParserQIE10" (or QIE11 equivalent)
 	- comment "waitrobot" to run test without waiting for robot
